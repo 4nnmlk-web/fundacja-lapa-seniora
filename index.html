@@ -1,223 +1,98 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pl">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Fundacja Łapa Seniora | Opieka i adopcje psów seniorów</title>
-  <meta name="description" content="Fundacja Łapa Seniora pomaga starszym psom znaleźć opiekę, dom na stałe i produkty dostosowane do ich potrzeb.">
-  <meta property="og:title" content="Fundacja Łapa Seniora">
-  <meta property="og:description" content="Wsparcie, adopcje i sklep dla psów seniorów 8+.">
-  <meta property="og:image" content="https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&amp;fit=crop&amp;w=1200&amp;q=80">
-  <meta property="og:type" content="website">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link href="style.css" rel="stylesheet">
+  <title>Festiwal Retrotechniki 2026 | Centrum Nowych Mediów</title>
+  <meta name="description" content="Dwa dni wykładów i warsztatów o dawnych komputerach, taśmach i archiwach cyfrowych.">
+  <link rel="stylesheet" href="vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "NGO",
-    "name": "Fundacja Łapa Seniora",
-    "description": "Organizacja pozarządowa zajmująca się opieką i adopcjami psów seniorów.",
-    "url": "https://4nnmlk-web.github.io/fundacja-lapa-seniora/",
-    "image": "https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=1200&q=80"
+    "@type": "Event",
+    "name": "Festiwal Retrotechniki 2026",
+    "startDate": "2026-11-28",
+    "location": { "@type": "Place", "name": "Centrum Nowych Mediów", "address": "ul. Przykładowa 1, Kraków" },
+    "organizer": { "@type": "Organization", "name": "Centrum Nowych Mediów" },
   }
   </script>
 </head>
 <body>
   <header>
-    <nav class="navbar navbar-expand-lg" aria-label="Główne menu">
+    <nav class="navbar navbar-expand-lg bg-dark navbar-dark">
       <div class="container">
-        <a class="navbar-brand" href="index.html">Łapa Seniora</a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuGlowne" aria-controls="menuGlowne" aria-expanded="false" aria-label="Przełącz menu">
+        <a class="navbar-brand" href="#"><img src="img/logo.svg" width="40" height="40" class="me-2">Retrotechnika</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Pokaż menu">
           <span class="navbar-toggler-icon"></span>
         </button>
-        <div class="collapse navbar-collapse" id="menuGlowne">
-          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-            <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Start</a></li>
-            <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
-            <li class="nav-item"><a class="nav-link" href="sklep.html">Sklep</a></li>
-            <li class="nav-item"><a class="nav-link" href="koszyk.html">Koszyk</a></li>
-            <li class="nav-item"><a class="nav-link" href="zamowienie.html">Zamówienie</a></li>
-            <li class="nav-item"><a class="nav-link" href="konto.html">Konto</a></li>
-            <li class="nav-item"><a class="nav-link" href="kontakt.html">Kontakt</a></li>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#program">Program</a></li>
+          <li class="nav-item"><a class="nav-link" href="#prelegenci">Prelegenci</a></li>
+          <li class="nav-item"><a class="nav-link" href="#bilety">Bilety</a></li>
+          <li class="nav-item"><a class="nav-link" href="regulamin.hmtl">Regulamin</a></li>
+          <li class="nav-item"><a class="nav-link" href="#kontakt">Kontakt</a></li>
           </ul>
         </div>
       </div>
     </nav>
   </header>
-
   <main>
-    <section class="hero py-5">
-      <div class="container">
-        <div class="row align-items-center g-4">
-          <div class="col-lg-6">
-            <h1 class="display-5">Starsze psy zasługują na spokojną i godną jesień życia</h1>
-            <p class="lead">Wspieramy psy w wieku 8+, pomagamy im odnaleźć opiekunów i zapewniamy odpowiednią pomoc.</p>
-            <a class="btn btn-cta" href="sklep.html">Wesprzyj seniora</a>
-          </div>
-          <div class="col-lg-6">
-            <img class="hero-image rounded" src="https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Starszy pies o jasnej sierści siedzący na zewnątrz">
-          </div>
+    <section class="hero container py-5">
+      <span class="plakietka">Nowość!</span>
+      <h1>Festiwal Retrotechniki i&nbsp;Przyszłości Danych</h1>
+      <p class="lead">Dwa dni wykładów i warsztatów o dawnych komputerach, taśmach i archiwach cyfrowych.</p>
+      <a href="#bilety" class="btn btn-warning btn-zapis" title="Zapisz się">✎</a>
+    </section>
+    <section class="container">
+      <div class="baner-partnerzy">Partnerzy: Muzeum Komputerów · Archiwum Cyfrowe · Radio Retro · Fundacja Taśma</div>
+    </section>
+    <section id="program" class="container py-4">
+      <h2>Program</h2>
+      <ul>
+        <li>10:00 Jak czytać taśmy magnetyczne po 40 latach</li>
+        <li>11:30 Emulacja zamiast muzeum: ratowanie starych gier</li>
+        <li>14:00 Warsztat: digitalizacja dyskietek</li>
+      </ul>
+      <img src="img/sala.svg" class="img-fluid rounded" width="300" height="200" alt="Sala główna Centrum podczas warsztatów">
+      <img src="img/plakat-2026.jpg" class="img-fluid" alt="Materiał informacyjny festiwalu">
+    </section>
+    <section id="prelegenci" class="container py-4">
+      <h2>Prelegenci</h2>
+      <div class="row g-4">
+        <div class="col-12 col-md-4">
+          <img src="img/prelegent1.svg" class="img-fluid rounded" width="300" height="200">
+          <h3 class="h5 mt-2">Dr Anna Wiśniewska</h3>
+        </div>
+        <div class="col-12 col-md-4">
+          <img src="img/prelegent2.svg" class="img-fluid rounded" width="300" height="200" alt="Prof. Jan Malec z taśmą magnetyczną">
+          <h3 class="h5 mt-2">Prof. Jan Malec</h3>
+        </div>
+        <div class="col-12 col-md-4">
+          <img src="img/prelegent3.svg" class="img-fluid rounded" width="300" height="200" alt="Inż. Ewa Sobczak przy serwerze">
+          <h3 class="h5 mt-2">Inż. Ewa Sobczak</h3>
         </div>
       </div>
     </section>
-
-    <section class="py-5" aria-labelledby="o-nas">
-      <div class="container">
-        <div class="row align-items-center g-4">
-          <div class="col-md-5">
-            <img class="section-image rounded" src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Opiekunka przytulająca psa seniora">
-          </div>
-          <div class="col-md-7">
-            <h2 id="o-nas">O nas</h2>
-            <p>Fundacja Łapa Seniora to organizacja pozarządowa działająca na rzecz psów w wieku 8+. Pomagamy organizować leczenie, domy tymczasowe i adopcje.</p>
-            <p>Wiemy, że starszy pies może być spokojnym, wdzięcznym i pełnym zaufania członkiem rodziny.</p>
-          </div>
-        </div>
-      </div>
+    <section id="bilety" class="container py-4">
+      <h2>Bilety</h2>
+      <form>
+        <input type="email" class="form-control mb-2" placeholder="Twój e-mail">
+        <button type="submit" class="btn btn-primary">Zapisz mnie</button>
+      </form>
     </section>
-
-    <section class="py-5 section-muted" aria-labelledby="oferta">
-      <div class="container">
-        <div class="row mb-4">
-          <div class="col-12">
-            <h2 id="oferta">Jak pomagamy</h2>
-          </div>
-        </div>
-        <div class="row g-4">
-          <div class="col-md-4">
-            <article class="card h-100">
-              <div class="card-body">
-                <h3 class="h4 card-title">Opieka weterynaryjna</h3>
-                <p class="card-text">Organizujemy badania, leczenie i regularną kontrolę zdrowia seniorów.</p>
-              </div>
-            </article>
-          </div>
-          <div class="col-md-4">
-            <article class="card h-100">
-              <div class="card-body">
-                <h3 class="h4 card-title">Adopcje do domu</h3>
-                <p class="card-text">Dobieramy opiekunów do temperamentu, wieku i potrzeb każdego psa.</p>
-              </div>
-            </article>
-          </div>
-          <div class="col-md-4">
-            <article class="card h-100">
-              <div class="card-body">
-                <h3 class="h4 card-title">Produkty dla seniorów</h3>
-                <p class="card-text">W sklepie proponujemy karmę, pomocne akcesoria i wygodne legowiska.</p>
-              </div>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="py-5" aria-labelledby="wpisy">
-      <div class="container">
-        <div class="row mb-4">
-          <div class="col-12">
-            <h2 id="wpisy">Z naszych wpisów</h2>
-          </div>
-        </div>
-        <div class="row g-4">
-          <div class="col-md-4">
-            <article class="card h-100">
-              <img class="card-img-top" src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Dwa starsze psy spacerujące na łonie natury">
-              <div class="card-body">
-                <h3 class="h4 card-title">Pierwsze dni psa seniora w domu</h3>
-                <p class="card-text">Jak budować zaufanie i wprowadzać spokojną rutynę.</p>
-                <a class="btn btn-outline-primary" href="single.html">Czytaj wpis</a>
-              </div>
-            </article>
-          </div>
-          <div class="col-md-4">
-            <article class="card h-100">
-              <img class="card-img-top" src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Uśmiechnięty starszy pies siedzący na trawie">
-              <div class="card-body">
-                <h3 class="h4 card-title">Zdrowie psa po ósmym roku życia</h3>
-                <p class="card-text">Kontrole, ruch i dieta dopasowane do starszego organizmu.</p>
-                <a class="btn btn-outline-primary" href="single.html">Czytaj wpis</a>
-              </div>
-            </article>
-          </div>
-          <div class="col-md-4">
-            <article class="card h-100">
-              <img class="card-img-top" src="https://images.unsplash.com/photo-1477884213360-7e9d7dcc1e48?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Pies senior odpoczywający obok człowieka">
-              <div class="card-body">
-                <h3 class="h4 card-title">Dlaczego warto adoptować seniora</h3>
-                <p class="card-text">Cierpliwość, bliskość i wielka wdzięczność starszego pupila.</p>
-                <a class="btn btn-outline-primary" href="single.html">Czytaj wpis</a>
-              </div>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="py-5 section-muted" aria-labelledby="produkty">
-      <div class="container">
-        <div class="row mb-4">
-          <div class="col-12">
-            <h2 id="produkty">Wyróżnione produkty</h2>
-          </div>
-        </div>
-        <div class="row g-4">
-          <div class="col-md-4">
-            <article class="card h-100">
-              <img class="card-img-top" src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Karma i miska przygotowane dla psa seniora">
-              <div class="card-body">
-                <h3 class="h4 card-title">Karma dla seniorów</h3>
-                <p class="card-text">Zbilansowana forma dopasowana do starszego psa.</p>
-                <a class="btn btn-primary" href="produkt.html">Zobacz produkt</a>
-              </div>
-            </article>
-          </div>
-          <div class="col-md-4">
-            <article class="card h-100">
-              <img class="card-img-top" src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Miękkie legowisko dla starszego psa">
-              <div class="card-body">
-                <h3 class="h4 card-title">Ortopediczne legowisko</h3>
-                <p class="card-text">Wsparcie stawów i wygodny odpoczynek przez cały dzień.</p>
-                <a class="btn btn-primary" href="produkt.html">Zobacz produkt</a>
-              </div>
-            </article>
-          </div>
-          <div class="col-md-4">
-            <article class="card h-100">
-              <img class="card-img-top" src="https://images.unsplash.com/photo-1530281700549-e82e7bf110d6?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Spacerowa smycz przygotowana dla psa seniora">
-              <div class="card-body">
-                <h3 class="h4 card-title">Smycz stabilizująca</h3>
-                <p class="card-text">Bezpieczne i komfortowe spacery dla starszych psów.</p>
-                <a class="btn btn-primary" href="produkt.html">Zobacz produkt</a>
-              </div>
-            </article>
-          </div>
-        </div>
-      </div>
+    <section id="regulamin" class="container py-4">
+      <h2>Regulamin</h2>
+      <p>Udział w wydarzeniu jest bezpłatny po rejestracji.</p>
     </section>
   </main>
-
-  <footer class="footer py-4">
+  <footer id="kontakt" class="stopka py-4">
     <div class="container">
-      <div class="row g-4">
-        <div class="col-md-6">
-          <h2 class="h4">Fundacja Łapa Seniora</h2>
-          <p>Opieka, adopcje i wsparcie dla psów 8+.</p>
-        </div>
-        <div class="col-md-6">
-          <nav aria-label="Menu stopki">
-            <ul class="list-unstyled row g-2">
-              <li class="col-6"><a href="kontakt.html">Kontakt</a></li>
-              <li class="col-6"><a href="polityka-prywatnosci.html">Polityka prywatności</a></li>
-              <li class="col-6"><a href="konto.html">Konto</a></li>
-              <li class="col-6"><a href="sklep.html">Sklep</a></li>
-            </ul>
-          </nav>
-        </div>
-      </div>
+      <p>Centrum Nowych Mediów, ul. Przykładowa 1, Kraków · kontakt@przyklad.pl</p>
     </div>
   </footer>
-
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="vendor/bootstrap.bundle.min.js"></script>
+  <script src="skrypt.js"></script>
 </body>
 </html>
